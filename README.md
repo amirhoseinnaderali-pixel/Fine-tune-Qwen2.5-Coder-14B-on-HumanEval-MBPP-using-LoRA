@@ -148,13 +148,9 @@ GRADIENT_ACCUMULATION_STEPS = 8
 3. Ensure 10GB free space on Google Drive
 4. Compare Section 1 (base) vs Section 8 (fine-tuned) outputs
 
-## Expected Results
+## Evaluation scope
 
-After fine-tuning:
-- Better code structure
-- Improved problem understanding
-- Cleaner solutions
-- Better edge case handling
+This project uses HumanEval and MBPP examples for adaptation. Before reporting held-out performance, compare training IDs and near-duplicate solutions with the evaluation set and trace the adapter used for each run. Report results on seen examples separately.
 
 ## License
 
